@@ -24,7 +24,7 @@ Rosée es una tienda online de lencería fina.  Permite explorar productos, regi
 
 1. Clonar el repositorio:
 ```
-git clone https://github.com/TU_USUARIO/mi-ecommerce.git
+git clone https://github.com/96061022/mi-ecommerce.git
 ```
 
 2. Entrar a la carpeta del proyecto:
