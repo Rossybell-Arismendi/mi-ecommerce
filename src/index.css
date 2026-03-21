@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Lato:wght@300;400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+}
+:root {
+  --azul-gris: #8aaab8;
+  --verde-oscuro: #3d4f4f;
+  --gris-medio: #7a8a8a;
+  --negro: #1a1e1e;
+  --fondo: #f4f6f7;
+  --crema: #ffffff;
+  --texto: #1a1e1e;
+  --texto-suave: #6b7a7a;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+}
+
+h1, h2, h3 {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+button {
+  font-family: 'Lato', sans-serif;
+  transition: opacity 0.2s ease, transform 0.15s ease;
+}
+
+button:hover {
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+
+input, select, textarea {
+  font-family: 'Lato', sans-serif;
+}
+
+
+@media (max-width: 768px) {
+
+ 
+  nav {
+    flex-direction: column !important;
+    height: auto !important;
+    padding: 16px 20px !important;
+    gap: 12px !important;
+  }
+
+  nav > a {
+    margin-bottom: 4px;
+  }
+
+  nav > div {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 6px !important;
+  }
+
+  
+  div[style*="gridTemplateColumns: '1fr 1fr 1fr'"] {
+    grid-template-columns: 1fr !important;
+  }
+
+  
+  div[style*="minmax(250px"] {
+    grid-template-columns: 1fr 1fr !important;
+  }
+
+  
+  footer > div:first-child {
+    grid-template-columns: 1fr !important;
+  }
+
+  
+  div[style*="gridTemplateColumns: '1fr 1fr'"] {
+    grid-template-columns: 1fr !important;
+  }
+
+  
+  div[style*="gap: '32px'"] {
+    flex-direction: column !important;
+  }
+}
+
+@media (max-width: 480px) {
+  
+  div[style*="minmax(250px"] {
+    grid-template-columns: 1fr !important;
+  }
+
+  
+  h1 {
+    font-size: 32px !important;
+  }
+
+  
+  img[style*="height: '500px'"] {
+    height: 300px !important;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .nav-desktop { display: none !important; }
+  .nav-hamburger { display: flex !important; }
+}
+
